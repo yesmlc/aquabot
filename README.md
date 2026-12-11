@@ -51,4 +51,4 @@ Aqua sends run logs to the developer for debugging purposes — sensitive detail
 
 ## Having trouble?
 
-You can reach out on Discord.
+You can reach out on Discord. (coming soon)
